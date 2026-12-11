@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+*.tsbuildinfo
+.vscode/*
+!.vscode/extensions.json
+.claude/settings.local.json
