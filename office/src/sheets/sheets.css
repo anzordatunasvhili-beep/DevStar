@@ -1,0 +1,32 @@
+/* Dev Star Sheets. The grid itself stays light in every theme, like paper: its toolbar icons and
+   cell colours are drawn for a white background. */
+
+.sheets-app { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; }
+.appbar-logo {
+  display: grid; place-items: center; width: 38px; height: 38px; margin: -4px 0 -4px -4px; padding: 0; border: 0;
+  border-radius: 10px; background: none; transition: background-color 0.15s;
+}
+.appbar-logo:hover { background: var(--bg-hover); }
+.spin { animation: spin 0.9s linear infinite; }
+
+.sheets-host {
+  flex: 1; min-height: 0; position: relative; overflow: hidden;
+  background: #fff; color: #262626; color-scheme: light;
+}
+.sheets-host > .fortune-container { position: absolute; inset: 0; height: auto; font-family: var(--font-ui), 'Helvetica Neue', Arial, sans-serif; }
+
+/* The toolbar in Dev Star's manner: quieter, rounder. */
+.sheets-host .fortune-toolbar { padding: 4px 8px; border-bottom: 1px solid #e3e3e0; background: #fafaf8; }
+.sheets-host .fortune-toolbar-button,
+.sheets-host .fortune-toolbar-combo { border-radius: 6px; }
+.sheets-host .fortune-toolbar-button:hover,
+.sheets-host .fortune-toolbar-combo:hover { background: #ececea; }
+.sheets-host .fortune-toolbar-button.active,
+.sheets-host .fortune-toolbar-combo.active { background: #dff2e7; }
+.sheets-host .fortune-toolbar-divider { background: #e3e3e0; }
+.sheets-host .fortune-fx-editor { border-bottom: 1px solid #e3e3e0; }
+.sheets-host .fortune-sheettab-container { background: #fafaf8; border-top: 1px solid #e3e3e0; }
+.sheets-host .fortune-sheettab-container .luckysheet-sheets-item-active,
+.sheets-host .fortune-sheettab-container .fortune-sheettab-container-c .luckysheet-sheets-item-active { color: #0f8f50; }
+.sheets-host .luckysheet-cell-selected { border-color: #0f8f50 !important; }
+.sheets-host .luckysheet-cs-fillhandle { background-color: #0f8f50 !important; }

@@ -1,0 +1,42 @@
+/* Files: the explorer on the left (as Sonico IDE's side bar), the file picked on the right. */
+.files-app { flex: 1; min-height: 0; display: flex; }
+.files-side {
+  width: 300px; flex: 0 0 300px; min-height: 0; display: flex; flex-direction: column;
+  padding: 12px 10px 8px; background: var(--bg-side); border-right: 1px solid var(--border-soft);
+}
+.files-detail { flex: 1; min-width: 0; overflow: auto; display: flex; padding: 32px; }
+
+.files-welcome { margin: auto; max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.files-welcome h1 { margin: 4px 0 0; font-size: 22px; }
+.files-welcome p { margin: 0; line-height: 1.5; }
+.files-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; margin: 14px 0 10px; }
+.files-app-card {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; text-align: left;
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-card);
+}
+.files-app-card div { display: flex; flex-direction: column; min-width: 0; font-size: 12.5px; }
+.files-app-card span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.files-card {
+  margin: 0 auto; width: 100%; max-width: 620px; align-self: flex-start; display: flex; flex-direction: column; gap: 18px;
+  padding: 22px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-card);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.files-preview {
+  display: flex; align-items: center; justify-content: center; min-height: 180px; max-height: 420px; overflow: hidden;
+  background: var(--bg-subtle); border: 1px solid var(--border-soft); border-radius: 10px;
+  background-image: linear-gradient(45deg, var(--bg-hover) 25%, transparent 25%, transparent 75%, var(--bg-hover) 75%), linear-gradient(45deg, var(--bg-hover) 25%, transparent 25%, transparent 75%, var(--bg-hover) 75%);
+  background-size: 16px 16px; background-position: 0 0, 8px 8px;
+}
+.files-preview.waiting { background-image: none; }
+.files-preview img { max-width: 100%; max-height: 418px; object-fit: contain; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12); }
+.files-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.files-title > div { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.files-title h1 { margin: 0; font-size: 17px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.files-app-logo { display: flex; }
+.files-facts { display: grid; grid-template-columns: max-content 1fr; gap: 7px 18px; margin: 0; font-size: 13px; }
+.files-facts dt { color: var(--text-muted); }
+.files-facts dd { margin: 0; min-width: 0; }
+.files-path { font-family: var(--font-mono); font-size: 11.5px; overflow-wrap: anywhere; color: var(--text-2); }
+.files-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.files-card > p { margin: 0; }

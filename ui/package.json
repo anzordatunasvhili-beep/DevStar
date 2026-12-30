@@ -1,0 +1,28 @@
+{
+  "name": "dev-star-ui",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "The interface of Dev Star, shown by the Windows app in ../app",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@mozilla/readability": "^0.6.0",
+    "dompurify": "^3.5.1",
+    "material-symbols": "^0.50.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  }
+}

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DevStar</RootNamespace>
+    <AssemblyName>DevStar</AssemblyName>
+    <Product>Dev Star</Product>
+    <Version>0.2.0</Version>
+    <!-- Only other projects would need one, and nothing builds against this app. -->
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <!-- The package also brings the WPF control, which is not used. -->
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" />
+    <!-- The interface, built by `npm run build` in ui/. -->
+    <Content Include="..\ui\dist\**" LinkBase="ui" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Dev Star Office (PDF tools, Sheets, Docs), built by `npm run build` in office/; its icon by office-icon.ps1. -->
+    <Content Include="..\office\dist\**" LinkBase="office" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="office.ico" Condition="Exists('office.ico')" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The VPN, built by vpn/build.ps1. -->
+    <Content Include="..\vpn\bin\devstar-vpn.exe" Condition="Exists('..\vpn\bin\devstar-vpn.exe')" Link="devstar-vpn.exe" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
